@@ -43683,4 +43683,9 @@
 {"ent_seq":5748119}
 {"ent_seq":5748120,"k_ele":[{"keb":"明辰","composition":"明 辰","dependencies":"明 辰","kanji":"明 辰"}]}
 {"ent_seq":5748121,"k_ele":[{"keb":"明辰","composition":"明 辰","dependencies":"明 辰","kanji":"明 辰"}]}
+{"ent_seq":5748122}
+{"ent_seq":5748123,"k_ele":[{"keb":"鋳車","composition":"鋳 車","dependencies":"鋳る 鋳 車","kanji":"鋳 車"}]}
+{"ent_seq":5748124,"k_ele":[{"keb":"火鉈","composition":"火 鉈","dependencies":"火 鉈","kanji":"火 鉈"}]}
+{"ent_seq":5748125,"k_ele":[{"keb":"淘宝","dependents":"淘宝網","kanji":"淘 宝"}]}
+{"ent_seq":5748126,"k_ele":[{"keb":"バウンティ号の反乱","composition":"バウンティ 号 の 反乱","dependencies":"バウンティ 号 の 反乱","kanji":"号 反 乱"}]}
 {"ent_seq":9999990,"k_ele":[{"keb":"ＪＭｎｅｄｉｃｔ"}]}

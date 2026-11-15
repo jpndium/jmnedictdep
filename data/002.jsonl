@@ -29570,8 +29570,8 @@
 {"ent_seq":5130325,"k_ele":[{"keb":"宇多津町","composition":"宇多津 町","dependencies":"宇多津 町","dependents":"綾歌郡宇多津町","kanji":"宇 多 津 町"}]}
 {"ent_seq":5130326,"k_ele":[{"keb":"宇多天皇","composition":"宇多 天皇","dependencies":"宇多 天皇","kanji":"宇 多 天 皇"}]}
 {"ent_seq":5130327,"k_ele":[{"keb":"宇多天皇陵","composition":"宇多 天皇陵","dependencies":"宇多 天皇 陵 天皇陵","kanji":"宇 多 天 皇 陵"}]}
-{"ent_seq":5130328,"k_ele":[{"keb":"宇多田","dependents":"宇多田ヒカル 宇多田照實","kanji":"宇 多 田"}]}
-{"ent_seq":5130329,"k_ele":[{"keb":"宇多田ヒカル","composition":"宇多田 ヒカル","dependencies":"宇多田 ヒカル","kanji":"宇 多 田"}]}
+{"ent_seq":5130328,"k_ele":[{"keb":"宇多田","dependents":"宇多田ヒカル 宇多田光 宇多田照實","kanji":"宇 多 田"}]}
+{"ent_seq":5130329,"k_ele":[{"keb":"宇多田ヒカル","composition":"宇多田 ヒカル","dependencies":"宇多田 ヒカル","kanji":"宇 多 田"},{"keb":"宇多田光","composition":"宇多田 光","dependencies":"宇多田 光","kanji":"宇 多 田 光"}]}
 {"ent_seq":5130330,"k_ele":[{"keb":"宇多田照實","composition":"宇多田 照實","dependencies":"宇多田 照實","kanji":"宇 多 田 照 實"}]}
 {"ent_seq":5130331,"k_ele":[{"keb":"宇多也","composition":"宇多 也","dependencies":"宇多 なり 也","kanji":"宇 多 也"}]}
 {"ent_seq":5130332,"k_ele":[{"keb":"宇多野","dependents":"宇多野上ノ谷 宇多野上ノ谷町 宇多野北ノ院 宇多野北ノ院町 宇多野御屋敷 宇多野御屋敷町 宇多野御池 宇多野御池町 宇多野柴橋 宇多野柴橋町 宇多野法安寺 宇多野法安寺町 宇多野福王子 宇多野福王子町 宇多野芝 宇多野芝町 宇多野長尾 宇多野長尾町 宇多野馬場 宇多野馬場町","kanji":"宇 多 野"}]}
