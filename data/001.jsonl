@@ -66968,7 +66968,6 @@
 {"ent_seq":5067432}
 {"ent_seq":5067433}
 {"ent_seq":5067434}
-{"ent_seq":5067435}
 {"ent_seq":5067436}
 {"ent_seq":5067437}
 {"ent_seq":5067438}
@@ -99998,3 +99997,4 @@
 {"ent_seq":5100656,"k_ele":[{"keb":"阿古曽町","kanji":"阿 古 曽 町"}]}
 {"ent_seq":5100657,"k_ele":[{"keb":"阿古滝","composition":"阿古 滝","dependencies":"阿古 滝","kanji":"阿 古 滝"}]}
 {"ent_seq":5100658,"k_ele":[{"keb":"阿古乃","composition":"阿古 乃","dependencies":"阿古 の 乃","kanji":"阿 古 乃"}]}
+{"ent_seq":5100659,"k_ele":[{"keb":"阿古木","composition":"阿古 木","dependencies":"阿古 木","kanji":"阿 古 木"}]}
