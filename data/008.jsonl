@@ -43688,4 +43688,6 @@
 {"ent_seq":5748125,"k_ele":[{"keb":"淘宝","dependents":"淘宝網","kanji":"淘 宝"}]}
 {"ent_seq":5748126,"k_ele":[{"keb":"バウンティ号の反乱","composition":"バウンティ 号 の 反乱","dependencies":"バウンティ 号 の 反乱","kanji":"号 反 乱"}]}
 {"ent_seq":5748128}
+{"ent_seq":5748129}
+{"ent_seq":5748130,"k_ele":[{"keb":"Ｋｉｍｉ","composition":"Kimi キミ","dependencies":"Kimi 君 キミ"}]}
 {"ent_seq":9999990,"k_ele":[{"keb":"ＪＭｎｅｄｉｃｔ"}]}
