@@ -25275,7 +25275,6 @@
 {"ent_seq":5025462}
 {"ent_seq":5025463}
 {"ent_seq":5025464}
-{"ent_seq":5025465}
 {"ent_seq":5025466}
 {"ent_seq":5025467}
 {"ent_seq":5025468}
@@ -99998,3 +99997,4 @@
 {"ent_seq":5100657,"k_ele":[{"keb":"阿古滝","composition":"阿古 滝","dependencies":"阿古 滝","kanji":"阿 古 滝"}]}
 {"ent_seq":5100658,"k_ele":[{"keb":"阿古乃","composition":"阿古 乃","dependencies":"阿古 の 乃","kanji":"阿 古 乃"}]}
 {"ent_seq":5100659,"k_ele":[{"keb":"阿古木","composition":"阿古 木","dependencies":"阿古 木","kanji":"阿 古 木"}]}
+{"ent_seq":5100660,"k_ele":[{"keb":"阿古木橋","composition":"阿古 木橋","dependencies":"阿古 木橋","kanji":"阿 古 木 橋"}]}
