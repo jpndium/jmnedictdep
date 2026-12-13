@@ -1,4 +1,3 @@
-{"ent_seq":5301339,"k_ele":[{"keb":"佐藤信秋","composition":"佐藤 信秋","dependencies":"佐藤 信秋","kanji":"佐 藤 信 秋"}]}
 {"ent_seq":5301340,"k_ele":[{"keb":"佐藤信人","composition":"佐藤 信人","dependencies":"佐藤 信人","kanji":"佐 藤 信 人"}]}
 {"ent_seq":5301341,"k_ele":[{"keb":"佐藤信二","composition":"佐藤 信二","dependencies":"佐藤 信二","kanji":"佐 藤 信 二"}]}
 {"ent_seq":5301342,"k_ele":[{"keb":"佐藤信之","composition":"佐藤 信之","dependencies":"佐藤 信之","kanji":"佐 藤 信 之"}]}
@@ -56235,9 +56234,9 @@
 {"ent_seq":5357744,"k_ele":[{"keb":"十詩恵","composition":"十 詩 恵","dependencies":"十 詩 恵","kanji":"十 詩 恵"}]}
 {"ent_seq":5357745,"k_ele":[{"keb":"十詩子","composition":"十 詩子","dependencies":"十 詩子","kanji":"十 詩 子"}]}
 {"ent_seq":5357746,"k_ele":[{"keb":"十児","composition":"十 児","dependencies":"十 児","kanji":"十 児"}]}
-{"ent_seq":5357747,"k_ele":[{"keb":"十字","dependents":"ミドリ十字 十字峠 十字峡 十字峡トンネル 十字峡小屋 十字星 十字路 十字郎 南十字 南十字星 白十字病院","kanji":"十 字"}]}
-{"ent_seq":5357748,"k_ele":[{"keb":"十字","dependents":"ミドリ十字 十字峠 十字峡 十字峡トンネル 十字峡小屋 十字星 十字路 十字郎 南十字 南十字星 白十字病院","kanji":"十 字"}]}
-{"ent_seq":5357749,"k_ele":[{"keb":"十字","dependents":"ミドリ十字 十字峠 十字峡 十字峡トンネル 十字峡小屋 十字星 十字路 十字郎 南十字 南十字星 白十字病院","kanji":"十 字"}]}
+{"ent_seq":5357747,"k_ele":[{"keb":"十字","dependents":"ミドリ十字 十字峠 十字峡 十字峡トンネル 十字峡小屋 十字星 十字路 十字郎 南十字 白十字病院","kanji":"十 字"}]}
+{"ent_seq":5357748,"k_ele":[{"keb":"十字","dependents":"ミドリ十字 十字峠 十字峡 十字峡トンネル 十字峡小屋 十字星 十字路 十字郎 南十字 白十字病院","kanji":"十 字"}]}
+{"ent_seq":5357749,"k_ele":[{"keb":"十字","dependents":"ミドリ十字 十字峠 十字峡 十字峡トンネル 十字峡小屋 十字星 十字路 十字郎 南十字 白十字病院","kanji":"十 字"}]}
 {"ent_seq":5357750,"k_ele":[{"keb":"十字架","kanji":"十 字 架"}]}
 {"ent_seq":5357751,"k_ele":[{"keb":"十字架","kanji":"十 字 架"}]}
 {"ent_seq":5357752,"k_ele":[{"keb":"十字街","dependents":"十字街駅","kanji":"十 字 街"}]}
@@ -99998,3 +99997,4 @@
 {"ent_seq":5401599,"k_ele":[{"keb":"条川","kanji":"条 川"}]}
 {"ent_seq":5401600,"k_ele":[{"keb":"条多朗","composition":"条 多朗","dependencies":"条 多朗","kanji":"条 多 朗"}]}
 {"ent_seq":5401601,"k_ele":[{"keb":"条多郎","composition":"条 多郎","dependencies":"条 多郎","kanji":"条 多 郎"}]}
+{"ent_seq":5401602,"k_ele":[{"keb":"条太","composition":"条 太","dependencies":"条 太","kanji":"条 太"}]}
