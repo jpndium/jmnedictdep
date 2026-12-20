@@ -18644,7 +18644,7 @@
 {"ent_seq":5621184,"k_ele":[{"keb":"武床","composition":"武 床","dependencies":"武 床","kanji":"武 床"}]}
 {"ent_seq":5621185,"k_ele":[{"keb":"武彰","composition":"武 彰","dependencies":"武 彰","kanji":"武 彰"}]}
 {"ent_seq":5621186,"k_ele":[{"keb":"武捷","composition":"武 捷","dependencies":"武 捷","kanji":"武 捷"}]}
-{"ent_seq":5621187,"k_ele":[{"keb":"武昌","dependents":"守屋武昌","kanji":"武 昌"}]}
+{"ent_seq":5621187,"k_ele":[{"keb":"武昌","dependents":"守屋武昌 武昌蜂起 武昌起義","kanji":"武 昌"}]}
 {"ent_seq":5621188,"k_ele":[{"keb":"武昭","dependents":"刈屋武昭 堀武昭 柏村武昭 石堂武昭","kanji":"武 昭"}]}
 {"ent_seq":5621189,"k_ele":[{"keb":"武昭","dependents":"刈屋武昭 堀武昭 柏村武昭 石堂武昭","kanji":"武 昭"}]}
 {"ent_seq":5621190,"k_ele":[{"keb":"武松","dependents":"岡田武松 進藤武松","kanji":"武 松"}]}
@@ -37195,7 +37195,7 @@
 {"ent_seq":5639793,"k_ele":[{"keb":"蜂屋敷","composition":"蜂 屋敷","dependencies":"蜂 屋敷","kanji":"蜂 屋 敷"}]}
 {"ent_seq":5639794,"k_ele":[{"keb":"蜂箇","kanji":"蜂 箇"}]}
 {"ent_seq":5639795,"k_ele":[{"keb":"蜂賀","kanji":"蜂 賀"}]}
-{"ent_seq":5639796,"k_ele":[{"keb":"蜂起","kanji":"蜂 起"}]}
+{"ent_seq":5639796,"k_ele":[{"keb":"蜂起","dependents":"武昌蜂起","kanji":"蜂 起"}]}
 {"ent_seq":5639797,"k_ele":[{"keb":"蜂郷","composition":"蜂 郷","dependencies":"蜂 里 郷","kanji":"蜂 郷"}]}
 {"ent_seq":5639798,"k_ele":[{"keb":"蜂原","composition":"蜂 原","dependencies":"蜂 原","kanji":"蜂 原"}]}
 {"ent_seq":5639799,"k_ele":[{"keb":"蜂光子","composition":"蜂 光子","dependencies":"蜂 光子","kanji":"蜂 光 子"}]}

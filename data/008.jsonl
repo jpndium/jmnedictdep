@@ -21769,7 +21769,6 @@
 {"ent_seq":5724624,"k_ele":[{"keb":"拂田","kanji":"拂 田"}]}
 {"ent_seq":5724625,"k_ele":[{"keb":"拇指嶽","composition":"拇指 嶽","dependencies":"拇指 嶽","kanji":"拇 指 嶽"}]}
 {"ent_seq":5724626,"k_ele":[{"keb":"拇速","kanji":"拇 速"}]}
-{"ent_seq":5724627,"k_ele":[{"keb":"拉","composition":"拉る 拉げる","dependencies":"拉る 拉げる","dependents":"克拉瑪依 塔克拉瑪干 塔克拉瑪干砂漠 布衣拉尓別川 布達拉宮 拉生 拉葡日対訳辞書 海拉爾","kanji":"拉"}]}
 {"ent_seq":5724628,"k_ele":[{"keb":"拉生","composition":"拉 生","dependencies":"拉る 拉げる 拉 生","kanji":"拉 生"}]}
 {"ent_seq":5724629,"k_ele":[{"keb":"挌","dependents":"北城挌太郎","kanji":"挌"}]}
 {"ent_seq":5724630,"k_ele":[{"keb":"拮石","kanji":"拮 石"}]}
@@ -43698,4 +43697,8 @@
 {"ent_seq":5748142}
 {"ent_seq":5748143,"k_ele":[{"keb":"国際民間航空機関","composition":"国際 民間 航空 機関","dependencies":"国際 民間 航空 機関","kanji":"国 際 民 間 航 空 機 関"}]}
 {"ent_seq":5748144,"k_ele":[{"keb":"国際民間航空デー","composition":"国際 民間 航空 デー","dependencies":"国際 民間 航空 デー","kanji":"国 際 民 間 航 空"}]}
+{"ent_seq":5748145,"k_ele":[{"keb":"阿拉山口","composition":"阿拉 山口","dependencies":"阿拉 山口","kanji":"阿 拉 山 口"}]}
+{"ent_seq":5748146,"k_ele":[{"keb":"赫図阿拉","composition":"赫 図 阿拉","dependencies":"赫 図 阿拉","kanji":"赫 図 阿 拉"}]}
+{"ent_seq":5748147,"k_ele":[{"keb":"武昌起義","composition":"武昌 起義","dependencies":"武昌 起義","kanji":"武 昌 起 義"}]}
+{"ent_seq":5748148,"k_ele":[{"keb":"武昌蜂起","composition":"武昌 蜂起","dependencies":"武昌 蜂起","kanji":"武 昌 蜂 起"}]}
 {"ent_seq":9999990,"k_ele":[{"keb":"ＪＭｎｅｄｉｃｔ"}]}
