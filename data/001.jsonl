@@ -52817,7 +52817,6 @@
 {"ent_seq":5053194}
 {"ent_seq":5053195}
 {"ent_seq":5053196}
-{"ent_seq":5053197}
 {"ent_seq":5053198}
 {"ent_seq":5053199}
 {"ent_seq":5053200}
@@ -71119,7 +71118,7 @@
 {"ent_seq":5071607}
 {"ent_seq":5071608}
 {"ent_seq":5071609}
-{"ent_seq":5071610}
+{"ent_seq":5071610,"k_ele":[{"keb":"仏陀伽耶","composition":"仏陀 伽耶","dependencies":"ブッダ 仏陀 伽耶","kanji":"仏 陀 伽 耶"}]}
 {"ent_seq":5071611}
 {"ent_seq":5071612}
 {"ent_seq":5071613}
@@ -99998,3 +99997,4 @@
 {"ent_seq":5100658,"k_ele":[{"keb":"阿古乃","composition":"阿古 乃","dependencies":"阿古 の 乃","kanji":"阿 古 乃"}]}
 {"ent_seq":5100659,"k_ele":[{"keb":"阿古木","composition":"阿古 木","dependencies":"阿古 木","kanji":"阿 古 木"}]}
 {"ent_seq":5100660,"k_ele":[{"keb":"阿古木橋","composition":"阿古 木橋","dependencies":"阿古 木橋","kanji":"阿 古 木 橋"}]}
+{"ent_seq":5100661,"k_ele":[{"keb":"阿古目","kanji":"阿 古 目"}]}

@@ -1,4 +1,3 @@
-{"ent_seq":5100661,"k_ele":[{"keb":"阿古目","kanji":"阿 古 目"}]}
 {"ent_seq":5100662,"k_ele":[{"keb":"阿呼","kanji":"阿 呼"}]}
 {"ent_seq":5100663,"k_ele":[{"keb":"阿己","kanji":"阿 己"}]}
 {"ent_seq":5100664,"k_ele":[{"keb":"阿戸","dependents":"沼田町阿戸","kanji":"阿 戸"}]}
@@ -60461,7 +60460,7 @@
 {"ent_seq":5161340,"k_ele":[{"keb":"伽冶","composition":"伽 冶","dependencies":"伽 冶","kanji":"伽 冶"}]}
 {"ent_seq":5161341,"k_ele":[{"keb":"伽冶子","composition":"伽 冶子","dependencies":"伽 冶子","kanji":"伽 冶 子"}]}
 {"ent_seq":5161342,"k_ele":[{"keb":"伽夜乃","composition":"伽夜 乃","dependencies":"伽夜 の 乃","kanji":"伽 夜 乃"}]}
-{"ent_seq":5161343,"k_ele":[{"keb":"伽耶","dependents":"伽耶奈 伽耶穂 伽耶邑 伽耶院 佐伯伽耶","kanji":"伽 耶"}]}
+{"ent_seq":5161343,"k_ele":[{"keb":"伽耶","dependents":"仏陀伽耶 伽耶奈 伽耶穂 伽耶邑 伽耶院 佐伯伽耶","kanji":"伽 耶"}]}
 {"ent_seq":5161344,"k_ele":[{"keb":"伽耶院","composition":"伽耶 院","dependencies":"伽耶 院","kanji":"伽 耶 院"}]}
 {"ent_seq":5161345,"k_ele":[{"keb":"伽耶子","kanji":"伽 耶 子"}]}
 {"ent_seq":5161346,"k_ele":[{"keb":"伽耶奈","composition":"伽耶 奈","dependencies":"伽耶 奈","kanji":"伽 耶 奈"}]}
@@ -99998,3 +99997,4 @@
 {"ent_seq":5200978,"k_ele":[{"keb":"季久央","composition":"季久 央","dependencies":"季久 央","kanji":"季 久 央"}]}
 {"ent_seq":5200979,"k_ele":[{"keb":"季久絵","composition":"季久 絵","dependencies":"季久 絵","kanji":"季 久 絵"}]}
 {"ent_seq":5200980,"k_ele":[{"keb":"季久久","composition":"季久 久","dependencies":"季久 久","kanji":"季 久 久"}]}
+{"ent_seq":5200981,"k_ele":[{"keb":"季久恵","composition":"季久 恵","dependencies":"季久 恵","kanji":"季 久 恵"}]}
